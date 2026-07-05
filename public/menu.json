@@ -1,0 +1,362 @@
+{
+  "categories": [
+    {
+      "id": "pollo-broaster",
+      "name": "Pollo Broaster",
+      "description": "Presas de pollo broaster crocantes, acompañadas de abundantes papas, ensalada y cremas.",
+      "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "salchipapa",
+      "name": "Salchipapa",
+      "description": "Platos de salchipapa con papas fritas, hotdog, ensalada, cremas y combinaciones contundentes.",
+      "image": "https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "hamburguesa",
+      "name": "Hamburguesa",
+      "description": "Hamburguesas económicas y contundentes con papas fritas, ensalada y cremas.",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "cremas",
+      "name": "Cremas",
+      "description": "Cremas y salsas de acompañamiento de la casa para tus platos favoritos.",
+      "image": "https://images.unsplash.com/photo-1470324161839-ce2bb6fa6bc3?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "alitas",
+      "name": "Alitas",
+      "description": "Alitas en versiones acevichadas o BBQ, acompañadas de papas crocantes y ensalada.",
+      "image": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas",
+      "description": "Bebidas frías y calientes para acompañar todos tus antojos.",
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "items": [
+    {
+      "id": "pb-alitas",
+      "category": "pollo-broaster",
+      "name": "Alitas",
+      "description": "Deliciosas presas de pollo acompañadas de abundantes papas, ensalada y cremas.",
+      "price": 9.00,
+      "image": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Popular"],
+      "available": true
+    },
+    {
+      "id": "pb-pierna",
+      "category": "pollo-broaster",
+      "name": "Pierna",
+      "description": "Presa de pollo broaster acompañada de abundantes papas, ensalada y cremas.",
+      "price": 10.00,
+      "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Recomendado"],
+      "available": true
+    },
+    {
+      "id": "pb-entrepierna",
+      "category": "pollo-broaster",
+      "name": "Entrepierna",
+      "description": "Presa de pollo broaster acompañada de abundantes papas, ensalada y cremas.",
+      "price": 10.00,
+      "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "pb-pecho",
+      "category": "pollo-broaster",
+      "name": "Pecho",
+      "description": "Presa de pecho de pollo broaster acompañada de abundantes papas, ensalada y cremas.",
+      "price": 13.00,
+      "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Familiar"],
+      "available": true
+    },
+    {
+      "id": "sp-clasica",
+      "category": "salchipapa",
+      "name": "Clásica",
+      "description": "Papas fritas, hotdog, ensalada y cremas.",
+      "price": 7.00,
+      "image": "https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Económico"],
+      "available": true
+    },
+    {
+      "id": "sp-especial",
+      "category": "salchipapa",
+      "name": "Especial",
+      "description": "Papas fritas, hotdog ahumado, huevo, chorizo, ensalada y cremas.",
+      "price": 11.00,
+      "image": "https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Popular"],
+      "available": true
+    },
+    {
+      "id": "sp-pobre",
+      "category": "salchipapa",
+      "name": "A lo Pobre",
+      "description": "Papas fritas, hotdog ahumado, huevo, plátano, ensalada y cremas.",
+      "price": 13.00,
+      "image": "https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Contundente"],
+      "available": true
+    },
+    {
+      "id": "sp-broaster",
+      "category": "salchipapa",
+      "name": "Salchibroaster",
+      "description": "Papas fritas, hotdog ahumado, pollo broaster, ensalada y cremas.",
+      "price": 13.00,
+      "image": "https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Recomendado"],
+      "available": true
+    },
+    {
+      "id": "h-clasica",
+      "category": "hamburguesa",
+      "name": "Clásica",
+      "description": "Hamburguesa de pollo y carne, papas fritas, ensalada y cremas.",
+      "price": 6.00,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Económico"],
+      "available": true
+    },
+    {
+      "id": "h-casera",
+      "category": "hamburguesa",
+      "name": "Casera",
+      "description": "Hamburguesa de carne, papas fritas, ensalada y cremas.",
+      "price": 8.00,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "h-royal",
+      "category": "hamburguesa",
+      "name": "Royal",
+      "description": "Hamburguesa de carne, huevo, queso, papas fritas, ensalada y cremas.",
+      "price": 9.00,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Popular"],
+      "available": true
+    },
+    {
+      "id": "h-deshilachado",
+      "category": "hamburguesa",
+      "name": "Pollo Deshilachado",
+      "description": "Pechuga de pollo deshilachado, papas fritas, ensalada y cremas.",
+      "price": 7.50,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "h-cryspi",
+      "category": "hamburguesa",
+      "name": "Cryspi Chicken",
+      "description": "Pechuga broaster, papas fritas, ensalada y cremas.",
+      "price": 10.00,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Favorito"],
+      "available": true
+    },
+    {
+      "id": "c-mayonesa",
+      "category": "cremas",
+      "name": "Mayonesa",
+      "description": "Crema clásica de mayonesa.",
+      "price": 0.00,
+      "image": "https://images.unsplash.com/photo-1570324161839-ce2bb6fa6bc3?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Gratis"],
+      "available": true
+    },
+    {
+      "id": "c-mostaza",
+      "category": "cremas",
+      "name": "Mostaza",
+      "description": "Crema clásica de mostaza.",
+      "price": 0.00,
+      "image": "https://images.unsplash.com/photo-1570324161839-ce2bb6fa6bc3?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Gratis"],
+      "available": true
+    },
+    {
+      "id": "c-ketchup",
+      "category": "cremas",
+      "name": "Ketchup",
+      "description": "Salsa de tomate tipo ketchup.",
+      "price": 0.00,
+      "image": "https://images.unsplash.com/photo-1570324161839-ce2bb6fa6bc3?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Gratis"],
+      "available": true
+    },
+    {
+      "id": "c-golf",
+      "category": "cremas",
+      "name": "Golf",
+      "description": "Salsa golf para acompañamiento.",
+      "price": 0.00,
+      "image": "https://images.unsplash.com/photo-1570324161839-ce2bb6fa6bc3?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Gratis"],
+      "available": true
+    },
+    {
+      "id": "c-tartara",
+      "category": "cremas",
+      "name": "Tártara",
+      "description": "Salsa tártara para acompañamiento.",
+      "price": 0.00,
+      "image": "https://images.unsplash.com/photo-1570324161839-ce2bb6fa6bc3?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Gratis"],
+      "available": true
+    },
+    {
+      "id": "c-aceituna",
+      "category": "cremas",
+      "name": "Aceituna",
+      "description": "Crema de aceituna.",
+      "price": 0.00,
+      "image": "https://images.unsplash.com/photo-1570324161839-ce2bb6fa6bc3?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Gratis"],
+      "available": true
+    },
+    {
+      "id": "c-ajipollero",
+      "category": "cremas",
+      "name": "Ají Pollero",
+      "description": "Ají pollero de la casa.",
+      "price": 0.00,
+      "image": "https://images.unsplash.com/photo-1570324161839-ce2bb6fa6bc3?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Gratis"],
+      "available": true
+    },
+    {
+      "id": "c-rocoto",
+      "category": "cremas",
+      "name": "Rocoto",
+      "description": "Crema o ají de rocoto.",
+      "price": 0.00,
+      "image": "https://images.unsplash.com/photo-1570324161839-ce2bb6fa6bc3?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Gratis"],
+      "available": true
+    },
+    {
+      "id": "c-huacatay",
+      "category": "cremas",
+      "name": "Huacatay",
+      "description": "Crema de huacatay.",
+      "price": 0.00,
+      "image": "https://images.unsplash.com/photo-1570324161839-ce2bb6fa6bc3?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Gratis"],
+      "available": true
+    },
+    {
+      "id": "al-4alitas",
+      "category": "alitas",
+      "name": "4 Alitas Acevichadas ó BBQ",
+      "description": "Alitas acevichadas o BBQ, acompañadas de papas crocantes, cremas y ensalada.",
+      "price": 13.00,
+      "image": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=600&q=80",
+      "labels": ["BBQ / Acevichada"],
+      "available": true
+    },
+    {
+      "id": "al-6alitas",
+      "category": "alitas",
+      "name": "6 Alitas Acevichadas ó BBQ",
+      "description": "Alitas acevichadas o BBQ, acompañadas de papas crocantes, cremas y ensalada.",
+      "price": 16.00,
+      "image": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=600&q=80",
+      "labels": ["BBQ / Acevichada"],
+      "available": true
+    },
+    {
+      "id": "b-agua",
+      "category": "bebidas",
+      "name": "Agua Mineral",
+      "description": "Agua mineral.",
+      "price": 1.50,
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "b-coca-inca",
+      "category": "bebidas",
+      "name": "Coca / Inca 600 ml",
+      "description": "Gaseosa Coca-Cola o Inca Kola de 600 ml.",
+      "price": 3.50,
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Frita / Helada"],
+      "available": true
+    },
+    {
+      "id": "b-vaso-chico",
+      "category": "bebidas",
+      "name": "Vaso Chico Chicha Morada ó Maracuyá",
+      "description": "Vaso chico de chicha morada o maracuyá.",
+      "price": 2.50,
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Fresco"],
+      "available": true
+    },
+    {
+      "id": "b-vaso-grande",
+      "category": "bebidas",
+      "name": "Vaso Grande Chicha Morada ó Maracuyá",
+      "description": "Vaso grande de chicha morada o maracuyá.",
+      "price": 3.50,
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Fresco"],
+      "available": true
+    },
+    {
+      "id": "b-litro-chicha",
+      "category": "bebidas",
+      "name": "Litro de Chicha",
+      "description": "Litro de chicha morada.",
+      "price": 10.00,
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Natural"],
+      "available": true
+    },
+    {
+      "id": "b-litro-maracuya",
+      "category": "bebidas",
+      "name": "Litro de Maracuyá",
+      "description": "Litro de bebida de maracuyá.",
+      "price": 8.00,
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Natural"],
+      "available": true
+    },
+    {
+      "id": "b-cafe",
+      "category": "bebidas",
+      "name": "Café",
+      "description": "Café caliente.",
+      "price": 2.50,
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Caliente"],
+      "available": true
+    },
+    {
+      "id": "b-infusiones",
+      "category": "bebidas",
+      "name": "Té, Anís, Manzanilla",
+      "description": "Infusiones calientes: té, anís o manzanilla.",
+      "price": 1.50,
+      "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80",
+      "labels": ["Caliente"],
+      "available": true
+    }
+  ]
+}
